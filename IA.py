@@ -4,8 +4,7 @@ import keyboard
 import sys
 
 #Primeiro: Você define a chave corretamente em uma variável e configura o genai para usá-la.
-#AVISO: Não suba este código com a chave diretamente para o GitHub.
-GOOGLE_API_KEY = "AIzaSyDqtryzby5ctWwqUPLnYmo7NHKqtdgcxGc" 
+GOOGLE_API_KEY = "sua chave api aqui" 
 
 try:
     genai.configure(api_key=GOOGLE_API_KEY)
@@ -96,4 +95,5 @@ while not robo_deve_parar:
         print(f"Ocorreu um erro ao chamar a API: {e}")
 
 print("--- Robô finalizado. ---")
+
 sys.exit()
